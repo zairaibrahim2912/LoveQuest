@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoveQuest ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio id="bgMusic" loop>
+    <source src="music/soft.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Floating Hearts -->
+<div id="hearts"></div>
+
+<!-- ================= WELCOME SCREEN ================= -->
+
+<section id="welcome" class="screen active">
+
+    <h1>❤️ LoveQuest ❤️</h1>
+
+    <h2>For My Purusha</h2>
+
+    <p>
+        Every heart has a story...
+        <br><br>
+        Today I want to tell you mine.
+    </p>
+
+    <button id="startBtn">
+        Open My Gift 🎁
+    </button>
+
+</section>
+
+<!-- ================= INSTRUCTIONS ================= -->
+
+<section id="instructions" class="screen">
+
+    <h1>❤️ Catch My Love ❤️</h1>
+
+    <p>
+        Drag the gift box with your finger.
+    </p>
+
+    <p>
+        Catch 10 hearts to unlock your surprise.
+    </p>
+
+    <button id="playBtn">
+        Start Game ❤️
+    </button>
+
+</section>
+
+<!-- ================= GAME ================= -->
+
+<section id="game" class="screen">
+
+    <h2 id="score">❤️ 0 / 10</h2>
+
+    <div id="gameArea">
+
+        <div id="basket">
+            🎁
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= WIN SCREEN ================= -->
+
+<section id="winner" class="screen">
+
+    <h1>🎉 Congratulations! 🎉</h1>
+
+    <h2>
+        You caught every little piece of my love.
+    </h2>
+
+    <button id="giftBtn">
+        Open Your Gift 💌
+    </button>
+
+</section>
+
+<!-- ================= ENVELOPE ================= -->
+
+<section id="envelopeScreen" class="screen">
+
+    <div id="envelope">
+        💌
+    </div>
+
+    <h2>Tap the Envelope ❤️</h2>
+
+</section>
+<!-- ================= LOVE LETTER ================= -->
+
+<section id="letterScreen" class="screen">
+
+    <div class="letter">
+
+        <img id="slideshow" src="photos/photo1.jpg" alt="Our Memories">
+
+        <h1>To My Purusha ❤️</h1>
+
+        <p id="letterText"></p>
+
+        <button id="nextBtn">
+            One Last Surprise ✨
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================= FINAL SCREEN ================= -->
+
+<section id="finalScreen" class="screen">
+
+    <div class="finalContent">
+
+        <h1>❤️</h1>
+
+        <h2>
+            In every lifetime...
+            <br><br>
+            I'd still choose you.
+        </h2>
+
+        <h3>
+            Happy Forever
+        </h3>
+
+        <h2>
+            29 • 12 • 2024
+        </h2>
+
+        <p>
+            Thank you for loving me.
+            <br><br>
+            Thank you for trusting me.
+            <br><br>
+            Thank you for staying.
+        </p>
+
+        <p>
+
+            Even on the days I couldn't find the right words...
+
+            I never stopped loving you.
+
+        </p>
+
+        <p>
+
+            I know we have laughed.
+
+            We have cried.
+
+            We have misunderstood each other.
+
+            We have learned.
+
+            We have grown.
+
+        </p>
+
+        <p>
+
+            Through every season of life...
+
+            my heart kept making the same choice.
+
+        </p>
+
+        <h2>
+
+            You.
+
+        </h2>
+
+        <p>
+
+            Always You.
+
+        </p>
+
+        <h3>
+
+            ❤️ Forever Your Wifey ❤️
+
+        </h3>
+
+        <h2>
+
+            Zaira
+
+        </h2>
+
+    </div>
+
+</section>
+<!-- ================= SECRET MESSAGE ================= -->
+
+<div id="secretMessage" style="display:none;">
+
+    <h2>❤️ One Last Thing... ❤️</h2>
+
+    <p>
+        If I had a thousand hearts...
+        <br><br>
+        I'd still give every single one to you.
+    </p>
+
+    <p>
+        You are my comfort.
+        <br>
+        My safe place.
+        <br>
+        My favorite person.
+    </p>
+
+    <p>
+        No matter where life takes us...
+        <br><br>
+        I'll keep choosing you.
+    </p>
+
+</div>
+
+<!-- Confetti Library -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<!-- Main JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
